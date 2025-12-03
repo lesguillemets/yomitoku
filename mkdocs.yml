@@ -75,6 +75,7 @@ nav:
   - Module Usage: module.md
   - Module Output: schemas.md
   - Model Config: configuration.md
+  - Network & Privacy: network_and_privacy.md
   - Release Note: release_note.md
   - MCP: mcp.md
   - Commercial Use: commercial_use_guideline.md
